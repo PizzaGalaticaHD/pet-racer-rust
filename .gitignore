@@ -1,0 +1,8 @@
+# Só entra o que está nesta lista.
+/*
+!/.gitignore
+!/README.md
+!/instalar.ps1
+!/docs/
+/docs/*
+!/docs/imagens/
