@@ -16,6 +16,7 @@
 <p align="center">
   <a href="#-como-instalar">Instalar</a> ·
   <a href="#-comandos">Comandos</a> ·
+  <a href="#-campanha">Campanha</a> ·
   <a href="#-o-que-melhorou">O que melhorou</a> ·
   <a href="#-antes-e-depois">Antes e depois</a> ·
   <a href="#-perguntas-comuns">Perguntas</a> ·
@@ -105,6 +106,21 @@ progresso continua em `Jogos Salvos\Pet Racer Rust`, e o jogo original não é t
 
 As teclas podem ser trocadas em **Definições → Comandos**. Nos menus valem o mouse, as setas, Enter e Esc.
 
+## 🏆 Campanha
+
+- **33 corridas** com o bicho que você escolher, do Touro ao Leão. Chegue entre os três primeiros para avançar; contra um chefe, só a vitória serve.
+- **Oficina**: cada corrida paga um prêmio, que você gasta em motor, pneus, freio, amortecedor e turbo.
+- **50, 100 ou 150cc**: a mais rápida abre quando você tem os 12 bichos. Vale também na corrida livre, com recordes separados.
+- **História**: cada um dos 12 bichos tem a sua, com abertura, uma cena a cada terra nova e um final. Dá para pular e rever.
+
+| Oficina | História |
+|:---:|:---:|
+| <img src="docs/imagens/campanha-oficina.jpg" alt="Oficina da campanha, com o carro da galinha, cinco peças, o nível e o preço de cada uma"> | <img src="docs/imagens/campanha-historia.jpg" alt="Cena da história da campanha, com legenda entre duas tarjas"> |
+
+<img src="docs/imagens/campanha-turma.jpg" width="100%" alt="Os doze bichos falando, cada um em uma cena da história">
+
+Jogava a Aventura da versão 1.0.0? Ela vira uma campanha na mesma pista, e as pistas que você já venceu rendem dinheiro.
+
 ## ✨ O que melhorou
 
 - **Visual novo**, feito por código: pistas, grama, árvores, céu, água, luz e sombras. Prefere o antigo? Ele está em **Definições → Áudio Vídeo → Visual**.
@@ -181,7 +197,7 @@ O mesmo desenho, ampliado. À esquerda, como ficava; à direita, com o filtro no
 
 ## 🚧 Situação do projeto
 
-Já dá para jogar: as 16 pistas, nos dois sentidos, os 12 animais, os itens, a aventura, as corridas extras e os recordes.
+Já dá para jogar: as 16 pistas, nos dois sentidos, os 12 animais, os itens, a campanha, as corridas extras e os recordes.
 
 Ainda **não** tem:
 
@@ -213,8 +229,8 @@ Achou um problema? [Conte aqui](https://github.com/PizzaGalaticaHD/pet-racer-rus
 ## 🌍 In English
 
 **Pet Racer in Rust** is an unofficial, fan-made rewrite of the 2002 kart racer Pet Racer, made so the game keeps running on
-modern Windows. It adds new visuals (with a classic option), a speedometer and minimap, weather, turbo flames, new sound effects,
-a pause menu and graphics settings. The interface is in Portuguese.
+modern Windows. It adds a campaign with a garage, 50/100/150cc classes and a story for each of the 12 characters, new visuals (with a classic
+option), a speedometer and minimap, weather, turbo flames, new sound effects, a pause menu and graphics settings. The interface is in Portuguese.
 
 **You need your own installed copy of the original game.** No original files are included here, and the project is not affiliated
 with Techland. The program is free; its source code is not published.
